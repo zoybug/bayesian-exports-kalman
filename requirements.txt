@@ -1,0 +1,8 @@
+# Bayesian export forecasting pipeline
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pymc>=5.0
+pytensor>=2.12
+arviz>=0.16
+lxml>=4.9

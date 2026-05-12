@@ -1,0 +1,983 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><title></title><META http-equiv="Content-Type" content="text/html; charset=utf-8" /></head><body><table align="center"><tr><td colspan="6"><center><b>List of exporters for the selected product </b></center></td></tr><tr><td colspan="6"><center>   Product: TOTAL All products</center></td></tr></table><table><tr><td> </td></tr></table><table id="ctl00_PageContent_GridLegendTable" class="table_legend" border="0">
+	<tr>
+		<td>Sources: ITC calculations based on UN COMTRADE and ITC statistics.</td>
+	</tr><tr>
+		<td>The world aggregation represents the sum of reporting and non reporting countries  </td>
+	</tr><tr>
+		<td>Data based on the partner reported data (Mirror data) are shown in orange </td>
+	</tr><tr>
+		<td></td>
+	</tr><tr>
+		<td></td>
+	</tr><tr>
+		<td></td>
+	</tr><tr>
+		<td></td>
+	</tr>
+</table><table><tr><td> </td></tr></table><table id="ctl00_PageContent_GridLabelUnitTable" border="0">
+	<tr>
+		<td><span id="ctl00_PageContent_Label_Unit" class="Comment">Unit : US Dollar thousand</span></td>
+	</tr>
+</table><table><tr><td> </td></tr></table><div>
+	<table cellspacing="0" cellpadding="4" rules="all" border="1" id="ctl00_PageContent_MyGridView1" style="color:#002B54;border-color:#002B54;width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:#5D7B9D;font-size:80%;font-weight:bold;">
+			<th scope="col">Exporters</th><th scope="col">Exported value in 2005</th><th scope="col">Exported value in 2006</th><th scope="col">Exported value in 2007</th><th scope="col">Exported value in 2008</th><th scope="col">Exported value in 2009</th><th scope="col">Exported value in 2010</th><th scope="col">Exported value in 2011</th><th scope="col">Exported value in 2012</th><th scope="col">Exported value in 2013</th><th scope="col">Exported value in 2014</th><th scope="col">Exported value in 2015</th><th scope="col">Exported value in 2016</th><th scope="col">Exported value in 2017</th><th scope="col">Exported value in 2018</th><th scope="col">Exported value in 2019</th><th scope="col">Exported value in 2020</th><th scope="col">Exported value in 2021</th><th scope="col">Exported value in 2022</th><th scope="col">Exported value in 2023</th><th scope="col">Exported value in 2024</th>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td title="The world aggregation represents the sum of reporting and non reporting countries  " align="left" style="width:30%;">
+                            World
+                                </td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">10364377295</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">11988019843</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">13820169597</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">16025679077</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">12399266655</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">15101103033</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">18128012665</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">18398479074</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">18856400725</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">18828143949</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">16408746398</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">15925521694</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">17564441234</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">19328612991</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">18762267581</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">17507541851</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">22166126034</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">24722312663</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">23669609969</td><td title="The data aggregated are mirror and direct data" style="color:BlueViolet;border-color:#002B54;">23879911094</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            China
+                                </td><td>761953410</td><td>968935601</td><td>1220059668</td><td>1430693100</td><td>1201646800</td><td>1577763800</td><td>1898388400</td><td>2048782200</td><td>2209007300</td><td>2342292696</td><td>2281855922</td><td>2118980582</td><td>2271796142</td><td>2494230195</td><td>2498334248</td><td>2588402392</td><td>3361814264</td><td>3593601450</td><td>3388716312</td><td>3575457663</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            United States of America
+                                </td><td>901041411</td><td>1037029245</td><td>1162538150</td><td>1299898877</td><td>1056712100</td><td>1278099187</td><td>1481682200</td><td>1544932000</td><td>1577587300</td><td>1619742900</td><td>1503328350</td><td>1451459684</td><td>1547195403</td><td>1665688484</td><td>1642820352</td><td>1424934919</td><td>1754300368</td><td>2062937261</td><td>2019159665</td><td>2064516772</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Germany
+                                </td><td>977131972</td><td>1121962887</td><td>1328841354</td><td>1457462950</td><td>1125844048</td><td>1267743109</td><td>1483802558</td><td>1410146321</td><td>1450937515</td><td>1498238432</td><td>1323665116</td><td>1332489067</td><td>1444776367</td><td>1556622939</td><td>1486877250</td><td>1379900278</td><td>1631098969</td><td>1645377162</td><td>1681974764</td><td>1684013664</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Netherlands
+                                </td><td>349813023</td><td>400685883</td><td>477640554</td><td>545853405</td><td>431502452</td><td>492645872</td><td>569357971</td><td>552501891</td><td>575111979</td><td>575677265</td><td>464697216</td><td>468176328</td><td>527907822</td><td>587893084</td><td>576784455</td><td>551352792</td><td>696873257</td><td>768259270</td><td>741804035</td><td>725520286</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Japan
+                                </td><td>594940866</td><td>646725059</td><td>714327036</td><td>781412163</td><td>580718734</td><td>769773832</td><td>823183759</td><td>798620023</td><td>715097244</td><td>690217466</td><td>625005915</td><td>645589410</td><td>698021623</td><td>738164252</td><td>705842013</td><td>640953137</td><td>757461387</td><td>752071999</td><td>719844077</td><td>707995434</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Korea, Republic of
+                                </td><td>284418167</td><td>325457247</td><td>371477104</td><td>422003479</td><td>363531063</td><td>466380620</td><td>555208898</td><td>547854448</td><td>559648708</td><td>573091134</td><td>526900733</td><td>495465606</td><td>573716618</td><td>605169190</td><td>542333337</td><td>512788606</td><td>644438622</td><td>683584759</td><td>632225745</td><td>683691488</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Italy
+                                </td><td>370180743</td><td>416848747</td><td>499871159</td><td>542727535</td><td>406900260</td><td>446839830</td><td>523256296</td><td>501528851</td><td>518095103</td><td>529528733</td><td>456988626</td><td>461667625</td><td>507361400</td><td>549514773</td><td>537748429</td><td>498803832</td><td>615910260</td><td>659387209</td><td>677095229</td><td>674873608</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mexico
+                                </td><td>214207306</td><td>249960546</td><td>271821215</td><td>291264809</td><td>229712337</td><td>298305075</td><td>349326582</td><td>370706658</td><td>379949273</td><td>396890473</td><td>380789105</td><td>373904303</td><td>409476446</td><td>450920374</td><td>460603696</td><td>416982170</td><td>494460765</td><td>577730713</td><td>592997234</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">669295575</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Hong Kong, China
+                                </td><td>292118674</td><td>322668792</td><td>349385575</td><td>370241819</td><td>329421935</td><td>400692015</td><td>455573380</td><td>492907472</td><td>535186743</td><td>524064899</td><td>510552779</td><td>516588131</td><td>549861455</td><td>569105740</td><td>535711019</td><td>551515756</td><td>672153980</td><td>611481903</td><td>576144442</td><td>640570014</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            France
+                                </td><td>444110500</td><td>490697221</td><td>550200987</td><td>608080707</td><td>476450113</td><td>517708224</td><td>585930214</td><td>558787004</td><td>568887786</td><td>569409930</td><td>495789383</td><td>490433291</td><td>524187065</td><td>569832501</td><td>557156716</td><td>478282779</td><td>573227524</td><td>608745460</td><td>637660373</td><td>626820762</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Canada
+                                </td><td>360552446</td><td>388178676</td><td>419881604</td><td>455632184</td><td>315176831</td><td>386579900</td><td>450430008</td><td>454098967</td><td>456598271</td><td>475177176</td><td>410688692</td><td>390195631</td><td>421042162</td><td>451116723</td><td>446207751</td><td>389926388</td><td>503963502</td><td>598582866</td><td>568413103</td><td>569244052</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Belgium
+                                </td><td>335536934</td><td>366439881</td><td>431251889</td><td>470051497</td><td>370970847</td><td>407357556</td><td>478525231</td><td>446557259</td><td>466846143</td><td>472121555</td><td>396919286</td><td>398345784</td><td>429799692</td><td>468629855</td><td>446876870</td><td>419478288</td><td>549499377</td><td>636424483</td><td>568505277</td><td>549570742</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            United Kingdom
+                                </td><td>392744019</td><td>458598557</td><td>454005490</td><td>482020962</td><td>359615540</td><td>422014118</td><td>517288693</td><td>481225754</td><td>548041853</td><td>511145443</td><td>466295683</td><td>411463356</td><td>441847324</td><td>490840364</td><td>468322416</td><td>402566008</td><td>468502713</td><td>530481545</td><td>519684227</td><td>512910100</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Singapore
+                                </td><td>230343507</td><td>273382013</td><td>301594913</td><td>341079321</td><td>271079918</td><td>352553383</td><td>416234571</td><td>408536162</td><td>410359160</td><td>409620054</td><td>346641061</td><td>329854222</td><td>373055543</td><td>412077471</td><td>390386234</td><td>373909153</td><td>457749966</td><td>515077895</td><td>475472598</td><td>504878086</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Viet Nam
+                                </td><td>32447129</td><td>39826223</td><td>48561343</td><td>62685130</td><td>57096274</td><td>72236665</td><td>96905674</td><td>114529171</td><td>132032854</td><td>150217139</td><td>162016742</td><td>176580787</td><td>215118607</td><td>243698698</td><td>264610323</td><td>281441457</td><td>335792598</td><td>370909157</td><td>353077513</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">499816774</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Taipei, Chinese
+                                </td><td>189436376</td><td>223800250</td><td>245884393</td><td>254155875</td><td>203035224</td><td>274563932</td><td>307585242</td><td>300887781</td><td>304571708</td><td>313159754</td><td>279943715</td><td>279020548</td><td>315734179</td><td>334244241</td><td>329512433</td><td>346633936</td><td>447557398</td><td>478224690</td><td>432943057</td><td>474618994</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Switzerland
+                                </td><td>149887649</td><td>166455126</td><td>196482244</td><td>236386211</td><td>204304594</td><td>195609280</td><td>234819262</td><td>312256654</td><td>357909510</td><td>311292919</td><td>290408721</td><td>302890960</td><td>299507520</td><td>310742992</td><td>314145207</td><td>318985767</td><td>380557523</td><td>402112025</td><td>420656666</td><td>446846629</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            India
+                                </td><td>100352637</td><td>121200606</td><td>145898053</td><td>181860898</td><td>176765036</td><td>220408496</td><td>301483250</td><td>289564769</td><td>336611389</td><td>317544642</td><td>263889005</td><td>260963959</td><td>295862157</td><td>323997680</td><td>323250726</td><td>275488745</td><td>394813673</td><td>452684214</td><td>431245536</td><td>441700612</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Spain
+                                </td><td>192787684</td><td>213990072</td><td>253778450</td><td>279197237</td><td>223097751</td><td>247565706</td><td>299207388</td><td>290680282</td><td>313106420</td><td>319651825</td><td>276958512</td><td>283761066</td><td>311953395</td><td>346064315</td><td>337202601</td><td>312080513</td><td>391558519</td><td>424286055</td><td>420169591</td><td>403702939</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Russian Federation
+                                </td><td>241451657</td><td>301550666</td><td>352266399</td><td>467993955</td><td>301796059</td><td>397067521</td><td>516992618</td><td>524766421</td><td>527265919</td><td>497833529</td><td>333501801</td><td>285491052</td><td>357083135</td><td>449347157</td><td>422777167</td><td>337105352</td><td>492314339</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">575226571</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">421884417</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">386035772</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Poland
+                                </td><td>89378002</td><td>109584071</td><td>138784983</td><td>171859898</td><td>136641305</td><td>157064948</td><td>188105090</td><td>179603599</td><td>203847918</td><td>214476794</td><td>194461157</td><td>196455270</td><td>221307621</td><td>261815269</td><td>251864773</td><td>254169032</td><td>317832125</td><td>365750694</td><td>381932840</td><td>380333187</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Australia
+                                </td><td>106011051</td><td>123324473</td><td>141181512</td><td>186853014</td><td>153899576</td><td>212108726</td><td>269423385</td><td>262678467</td><td>256678556</td><td>252680285</td><td>191320123</td><td>189389234</td><td>229722178</td><td>254525413</td><td>272579608</td><td>254531426</td><td>345599938</td><td>402166083</td><td>370869477</td><td>345858153</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Brazil
+                                </td><td>118592084</td><td>137574211</td><td>159816181</td><td>195764624</td><td>151791674</td><td>200433953</td><td>253665437</td><td>239952538</td><td>232543660</td><td>220920757</td><td>191134325</td><td>185235401</td><td>217739177</td><td>239889210</td><td>223998669</td><td>209180242</td><td>280814577</td><td>334463079</td><td>339695766</td><td>337046162</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Malaysia
+                                </td><td>141624046</td><td>160669231</td><td>175961863</td><td>198702475</td><td>157194832</td><td>198790691</td><td>226992682</td><td>227449500</td><td>228316107</td><td>234134977</td><td>200890906</td><td>189863395</td><td>217715510</td><td>247489373</td><td>238161125</td><td>233553703</td><td>299288393</td><td>353149561</td><td>312964855</td><td>330045621</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Saudi Arabia
+                                </td><td>180277727</td><td>210823972</td><td>232855983</td><td>312999364</td><td>191810273</td><td>250577016</td><td>364139419</td><td>387373983</td><td>375360918</td><td>313104739</td><td>203585995</td><td>180089070</td><td>220072547</td><td>294377190</td><td>259634476</td><td>173110415</td><td>276204569</td><td>411184942</td><td>320978141</td><td>305358131</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Thailand
+                                </td><td>110110034</td><td>130580046</td><td>153571126</td><td>177667390</td><td>152497203</td><td>195311520</td><td>228823973</td><td>229544513</td><td>228527440</td><td>227572764</td><td>211178474</td><td>213558947</td><td>235871371</td><td>249921314</td><td>245380465</td><td>229277734</td><td>267492416</td><td>284106705</td><td>280087768</td><td>299249160</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            United Arab Emirates
+                                </td><td>115452993</td><td></td><td>156634000</td><td>210000000</td><td></td><td></td><td></td><td>350123000</td><td>371217682</td><td>343043070</td><td>300478648</td><td>295046691</td><td>313547597</td><td>321006905</td><td>315942728</td><td>335296908</td><td>425159797</td><td>515621189</td><td>570245384</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">296147744</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Indonesia
+                                </td><td>85659948</td><td>100798616</td><td>114100873</td><td>137020424</td><td>116509992</td><td>157779103</td><td>203496619</td><td>190031839</td><td>182551754</td><td>176036194</td><td>150282258</td><td>144494206</td><td>168810637</td><td>180215036</td><td>167682996</td><td>163306490</td><td>231587887</td><td>291979103</td><td>258797196</td><td>264703354</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Türkiye
+                                </td><td>73476408</td><td>85534462</td><td>107271750</td><td>132027196</td><td>102142613</td><td>113883219</td><td>134906869</td><td>152461737</td><td>161480915</td><td>166504862</td><td>143844066</td><td>142606247</td><td>156992940</td><td>167923862</td><td>180870841</td><td>169657940</td><td>225264314</td><td>254171899</td><td>255627429</td><td>261801501</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Czech Republic
+                                </td><td>78208548</td><td>95140986</td><td>120900492</td><td>146087029</td><td>112884321</td><td>132140914</td><td>162391721</td><td>156422743</td><td>161524152</td><td>174279452</td><td>157194123</td><td>162087332</td><td>182231361</td><td>202521578</td><td>199469710</td><td>192307380</td><td>227168411</td><td>241689131</td><td>253327521</td><td>259292432</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Ireland
+                                </td><td>108419104</td><td>109859599</td><td>124137318</td><td>130165871</td><td>122162042</td><td>120538528</td><td>129708689</td><td>120208958</td><td>118443466</td><td>123039872</td><td>124717364</td><td>132044712</td><td>138707448</td><td>166095222</td><td>170757989</td><td>185185365</td><td>195997876</td><td>219836715</td><td>212869514</td><td>242218972</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Austria
+                                </td><td>117721712</td><td>134169531</td><td>156588407</td><td>172227952</td><td>131387248</td><td>144882002</td><td>169511433</td><td>158820719</td><td>166273910</td><td>169712859</td><td>145275530</td><td>144700690</td><td>159970531</td><td>176991971</td><td>171532055</td><td>169238399</td><td>203023624</td><td>212249157</td><td>224181574</td><td>213878140</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sweden
+                                </td><td>130263720</td><td>147370408</td><td>169061477</td><td>183880642</td><td>131116175</td><td>158410622</td><td>186898110</td><td>172437657</td><td>167493222</td><td>164677597</td><td>140006471</td><td>139390774</td><td>153158565</td><td>165966634</td><td>160531242</td><td>154935587</td><td>189635063</td><td>197527811</td><td>197533884</td><td>195761855</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Norway
+                                </td><td>103804222</td><td>122080570</td><td>135689375</td><td>168998885</td><td>116295913</td><td>130656792</td><td>160409821</td><td>160952207</td><td>155350553</td><td>144611290</td><td>105365688</td><td>89504910</td><td>102072155</td><td>123054756</td><td>102793716</td><td>82429462</td><td>160479746</td><td>271667221</td><td>177454635</td><td>168052921</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Hungary
+                                </td><td>62271839</td><td>74055406</td><td>94590870</td><td>108211166</td><td>82571847</td><td>94748737</td><td>111216834</td><td>102829804</td><td>108014637</td><td>112536244</td><td>100296847</td><td>103009508</td><td>113382077</td><td>123957885</td><td>122180658</td><td>119970720</td><td>141157092</td><td>149934115</td><td>158075487</td><td>167705355</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Denmark
+                                </td><td>82278145</td><td>90886573</td><td>101957401</td><td>116271811</td><td>92090687</td><td>96216730</td><td>112713339</td><td>106104022</td><td>110469532</td><td>110748921</td><td>94618817</td><td>94729013</td><td>101348491</td><td>108521449</td><td>109879084</td><td>106871154</td><td>125384922</td><td>129811334</td><td>136074398</td><td>133654778</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Slovakia
+                                </td><td>31852134</td><td>41686247</td><td>58036003</td><td>70188697</td><td>55553022</td><td>65289365</td><td>78998577</td><td>79913380</td><td>85173872</td><td>85774099</td><td>75010059</td><td>76990001</td><td>83428381</td><td>93465540</td><td>89920373</td><td>86265125</td><td>103994252</td><td>108594464</td><td>117590707</td><td>115616351</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            South Africa
+                                </td><td>46991047</td><td>52601760</td><td>64026608</td><td>73965546</td><td>53863892</td><td>82328530</td><td>107956344</td><td>98782056</td><td>95115323</td><td>92590712</td><td>81791370</td><td>76586727</td><td>89555817</td><td>95179154</td><td>90419473</td><td>85686133</td><td>123734050</td><td>123614816</td><td>110662795</td><td>110390555</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Iraq
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>84506037</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">54659355</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">49607766</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">69491904</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">97564069</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">91517447</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">65055419</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">87911709</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">134470047</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">114688074</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">108491307</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Chile
+                                </td><td>39685144</td><td>57080000</td><td>67028945</td><td>70995728</td><td>51974010</td><td>68093355</td><td>81327553</td><td>77701949</td><td>77746174</td><td>75385700</td><td>63187277</td><td>58659418</td><td>66552208</td><td>75826997</td><td>72779576</td><td>69964786</td><td>92887987</td><td>102625791</td><td>100290449</td><td>103312004</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Romania
+                                </td><td>27729576</td><td>32633852</td><td>40470700</td><td>49673522</td><td>40578774</td><td>49413386</td><td>62692001</td><td>57904330</td><td>65881442</td><td>69877891</td><td>60605048</td><td>63581004</td><td>70626887</td><td>80077606</td><td>77298748</td><td>70503421</td><td>87489809</td><td>96928059</td><td>100671174</td><td>100300263</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Qatar
+                                </td><td>25762498</td><td>34051307</td><td>42019943</td><td>67307143</td><td>48007107</td><td>74964415</td><td>114448021</td><td>132984792</td><td>136855146</td><td>131395763</td><td>77971079</td><td></td><td>67498106</td><td>84904617</td><td>72934956</td><td>51504158</td><td>87203291</td><td>130964473</td><td>97751494</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">88182863</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Portugal
+                                </td><td>38672069</td><td>44777436</td><td>52483606</td><td>57246285</td><td>44249980</td><td>49414051</td><td>59588302</td><td>58140500</td><td>62794139</td><td>63834386</td><td>55045026</td><td>55371549</td><td>62116841</td><td>74135906</td><td>67064074</td><td>61400262</td><td>75242767</td><td>82559524</td><td>83908918</td><td>85813704</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Kazakhstan
+                                </td><td>27846085</td><td>38244423</td><td>47747902</td><td>71171956</td><td>43195762</td><td>57244064</td><td>88107934</td><td>92281521</td><td>84698536</td><td>79458749</td><td>45955777</td><td>36775606</td><td>48342145</td><td>60956233</td><td>57722942</td><td>46949697</td><td>60321024</td><td>76139805</td><td>78735591</td><td>81618417</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Argentina
+                                </td><td>40106386</td><td>46546224</td><td>55779580</td><td>70018851</td><td>55672119</td><td>68174447</td><td>82981091</td><td>79982380</td><td>75962981</td><td>68404347</td><td>56752410</td><td>57733363</td><td>58644734</td><td>61781529</td><td>65115327</td><td>54883822</td><td>77838728</td><td>88268232</td><td>66700666</td><td>79720583</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Slovenia
+                                </td><td>17896024</td><td>20982713</td><td>26551122</td><td>29252924</td><td>22405415</td><td>24434752</td><td>28984136</td><td>27080022</td><td>28628740</td><td>30522102</td><td>26586979</td><td>27657728</td><td>31893790</td><td>36471279</td><td>37574594</td><td>44791710</td><td>57453555</td><td>69988673</td><td>73097825</td><td>79073154</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Finland
+                                </td><td>65238316</td><td>77279103</td><td>89798885</td><td>96896071</td><td>62860483</td><td>70116501</td><td>78794218</td><td>72974489</td><td>74445386</td><td>74338834</td><td>59682311</td><td>57325872</td><td>67280641</td><td>75258290</td><td>72839176</td><td>65606976</td><td>81500265</td><td>86228240</td><td>82567753</td><td>78154637</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Peru
+                                </td><td>17114289</td><td>23764897</td><td>28084585</td><td>31288212</td><td>26738260</td><td>38402213</td><td>46386022</td><td>52436073</td><td>48114379</td><td>38645855</td><td>33246845</td><td>36039994</td><td>44237949</td><td>47223269</td><td>45135222</td><td>38757234</td><td>56260115</td><td>63648101</td><td>64605821</td><td>74664216</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Philippines
+                                </td><td>41254683</td><td>47410117</td><td>50465711</td><td>49077540</td><td>38435802</td><td>51497515</td><td>48042129</td><td>51995224</td><td>56697803</td><td>61809755</td><td>58648378</td><td>56312889</td><td>63233344</td><td>67487925</td><td>70334023</td><td>63879430</td><td>74619723</td><td>78929719</td><td>72923286</td><td>72983914</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Oman
+                                </td><td>18691546</td><td>21585733</td><td>24691545</td><td>37719141</td><td>27650631</td><td>36599577</td><td>47091873</td><td>52138226</td><td>55497131</td><td>53220765</td><td>31926531</td><td>30013600</td><td>32904047</td><td>41762285</td><td>38723580</td><td>33479359</td><td>44590927</td><td>66063353</td><td>59010531</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">67321553</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Israel
+                                </td><td>42770660</td><td>46791913</td><td>54091395</td><td>61337485</td><td>47934614</td><td>58413028</td><td>67796328</td><td>63140635</td><td>66781207</td><td>68965008</td><td>64062217</td><td>60570596</td><td>61150141</td><td>61906412</td><td>58488466</td><td>50153246</td><td>60159734</td><td>72568881</td><td>59915951</td><td>61702646</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Kuwait
+                                </td><td></td><td>56003317</td><td>62691156</td><td>87457022</td><td>51959754</td><td>62698237</td><td>102695762</td><td>114536221</td><td>114124843</td><td>101131955</td><td>55161618</td><td>46242450</td><td>54985137</td><td>71941445</td><td>64357839</td><td>40149524</td><td>63129694</td><td>99712377</td><td>83983279</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">59549263</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bangladesh
+                                </td><td>9331583</td><td>11696700</td><td>13142953</td><td>15506719</td><td>15558634</td><td>19230983</td><td>24313744</td><td>24513501</td><td>24537341</td><td></td><td>31734162</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38617563</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">40936267</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">45592735</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">47704825</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">42079930</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">53835876</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">67438274</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">56865095</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">57522809</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Nigeria
+                                </td><td></td><td>59215233</td><td>53963111</td><td>81820518</td><td>49937460</td><td>86567913</td><td>125641031</td><td>143151183</td><td>89450809</td><td>98773957</td><td>48465647</td><td>34764915</td><td>41010138</td><td>52920065</td><td>53624701</td><td>33361475</td><td>47570421</td><td>63338596</td><td>60650575</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">56766427</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Greece
+                                </td><td>17434447</td><td>20942762</td><td>23504156</td><td>31127437</td><td>24236625</td><td>27585696</td><td>33377039</td><td>35151146</td><td>36261644</td><td>35755371</td><td>28289237</td><td>27810925</td><td>32154816</td><td>39490521</td><td>37885527</td><td>35070462</td><td>47244277</td><td>57568025</td><td>55051587</td><td>53357149</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Colombia
+                                </td><td>21190439</td><td>24390975</td><td>29991332</td><td>37625882</td><td>32852986</td><td>39819529</td><td>56953516</td><td>60273618</td><td>58821870</td><td>54794812</td><td>35690767</td><td>31095444</td><td>37770123</td><td>41769699</td><td>39496225</td><td>31045676</td><td>40488600</td><td>57259330</td><td>49542894</td><td>49551988</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Morocco
+                                </td><td>11197413</td><td>12731303</td><td>15321255</td><td>20094617</td><td>14027369</td><td>17764791</td><td>21649934</td><td>21417184</td><td>21967951</td><td>23815816</td><td>22197567</td><td>22850021</td><td>25619900</td><td>29317739</td><td>29592492</td><td>27704922</td><td>36578743</td><td>42331463</td><td>42477876</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">47487556</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Algeria
+                                </td><td>46001735</td><td>54612722</td><td>60163160</td><td>79297592</td><td>45193920</td><td>57050974</td><td>73436306</td><td>71865749</td><td>65998138</td><td>60387689</td><td>34795951</td><td>29992101</td><td>35191117</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">43070733</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">37052342</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22650197</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">39118633</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">66244497</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">57044198</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">47096935</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bulgaria
+                                </td><td>11739329</td><td>15101457</td><td>18575129</td><td>22485509</td><td>16502520</td><td>20608005</td><td>28165220</td><td>26698780</td><td>29510574</td><td>29386540</td><td>25778746</td><td>26688183</td><td>31588418</td><td>33787144</td><td>33454448</td><td>31918087</td><td>41213065</td><td>50068471</td><td>48001673</td><td>46416985</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            New Zealand
+                                </td><td>21728544</td><td>22409180</td><td>26930933</td><td>30577985</td><td>24932601</td><td>31363411</td><td>37683591</td><td>37304685</td><td>39443066</td><td>41619848</td><td>34297532</td><td>33759172</td><td>37016410</td><td>38434847</td><td>38183311</td><td>37468046</td><td>43361858</td><td>43996272</td><td>39763418</td><td>42530609</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Ukraine
+                                </td><td>34227974</td><td>38367609</td><td>49294390</td><td>66952306</td><td>39695648</td><td>51430286</td><td>68393034</td><td>68694495</td><td>63320469</td><td>53913302</td><td>38127040</td><td>36361032</td><td>43264495</td><td>47334680</td><td>50054402</td><td>49191564</td><td>68072095</td><td>44443214</td><td>36185539</td><td>40409549</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Lithuania
+                                </td><td>11781753</td><td>14135190</td><td>17162396</td><td>23769895</td><td>16496339</td><td>20813923</td><td>28068648</td><td>29652662</td><td>32599743</td><td>32394296</td><td>25411022</td><td>25022652</td><td>29888104</td><td>33334577</td><td>33150772</td><td>32790372</td><td>40698383</td><td>46501899</td><td>42625692</td><td>39720644</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Egypt
+                                </td><td>10645562</td><td>13719963</td><td>16167275</td><td>26335157</td><td>24213371</td><td>26331836</td><td>31582439</td><td>29417006</td><td>28779409</td><td>26812196</td><td>21858774</td><td>22973369</td><td>26434038</td><td>29303873</td><td>30505252</td><td>29322920</td><td>43636852</td><td>52115728</td><td>42051584</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38846217</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Angola
+                                </td><td>1155950</td><td>2126081</td><td>44177783</td><td>65772699</td><td>40639412</td><td>52612115</td><td>66427390</td><td>70863076</td><td>67712527</td><td>58672369</td><td>44731531</td><td>28057501</td><td>34815223</td><td>42021981</td><td>34819241</td><td>21043779</td><td>33743794</td><td>51268600</td><td>38732408</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">36720802</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Ecuador
+                                </td><td>9869357</td><td>12727796</td><td>13800364</td><td>18818325</td><td>13863050</td><td>17489922</td><td>22342524</td><td>23852017</td><td>24957644</td><td>25724432</td><td>18330608</td><td>16797667</td><td>19092352</td><td>21627978</td><td>22329379</td><td>20226568</td><td>26269228</td><td>35380362</td><td>31126424</td><td>34420386</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Pakistan
+                                </td><td>16050201</td><td>16932873</td><td>17838407</td><td>20279046</td><td>17554698</td><td>21413103</td><td>25343769</td><td>24613676</td><td>25120883</td><td>24722182</td><td>22089018</td><td>20533793</td><td>21911598</td><td>23778621</td><td>23818817</td><td>22245688</td><td>28880006</td><td>31175925</td><td>28950086</td><td>32460566</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Uzbekistan
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>10079210</td><td>10920700</td><td>14344696</td><td>13127295</td><td>14034977</td><td>15286928</td><td>21016917</td><td>31856439</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Serbia
+                                </td><td></td><td>6427892</td><td>8824701</td><td>10972082</td><td>8345076</td><td>9794516</td><td>11779478</td><td>11229031</td><td>14610779</td><td>14843348</td><td>13361043</td><td>14832645</td><td>16946130</td><td>19157001</td><td>19557555</td><td>19384734</td><td>25566161</td><td>28565681</td><td>30790286</td><td>31115484</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Libya, State of
+                                </td><td></td><td></td><td>32503487</td><td>44696436</td><td>27255515</td><td>36440414</td><td></td><td></td><td></td><td></td><td>10791394</td><td>9769353</td><td>20135528</td><td>30040892</td><td>29285909</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9465167</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">33190868</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">40248130</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">35743253</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29754476</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Congo, Democratic Republic of the
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>8685052</td><td>7192847</td><td>12295708</td><td>20004285</td><td>13382299</td><td>14230247</td><td>22334312</td><td>29367288</td><td>28517775</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28388372</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cambodia
+                                </td><td>3018613</td><td>3566413</td><td>3531237</td><td>4358188</td><td>4992010</td><td>5590104</td><td>6704137</td><td>5796274</td><td>6665903</td><td>6846019</td><td>8542434</td><td>9982663</td><td>11268954</td><td>12707908</td><td>14824722</td><td>17716469</td><td>17571783</td><td>20575773</td><td>23775412</td><td>26664502</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Azerbaijan
+                                </td><td>4347151</td><td>6372165</td><td>6058319</td><td>47756229</td><td>14688728</td><td>21278420</td><td>26480189</td><td>23827186</td><td>23904108</td><td>21751737</td><td>12646294</td><td>13380819</td><td>15306018</td><td>19489068</td><td>19635203</td><td>13732637</td><td>22206671</td><td>38146630</td><td>33898555</td><td>26554057</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Croatia
+                                </td><td>8772553</td><td>10376964</td><td>12360222</td><td>14123675</td><td>10491835</td><td>11810676</td><td>13364022</td><td>12368983</td><td>12741618</td><td>13843900</td><td>12843529</td><td>13647534</td><td>15732485</td><td>17210469</td><td>17063050</td><td>17144989</td><td>21919900</td><td>25592614</td><td>24975484</td><td>25968345</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Guyana
+                                </td><td>538652</td><td>567385</td><td>784714</td><td>830214</td><td>788385</td><td>900754</td><td>1178649</td><td>1436600</td><td>1375940</td><td>1174050</td><td>1286337</td><td>1444855</td><td>1786473</td><td>1482901</td><td>3842163</td><td>2805741</td><td>4243572</td><td>7866427</td><td>10811756</td><td>22414584</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Côte d'Ivoire
+                                </td><td>7247936</td><td>8147736</td><td>8067713</td><td>9726922</td><td>10305618</td><td>10285209</td><td>11109599</td><td>10860930</td><td>13742845</td><td>12686884</td><td>12559700</td><td>10631006</td><td>12688047</td><td>11793157</td><td>12935306</td><td>12454042</td><td>15356712</td><td>16395306</td><td>18356186</td><td>20548862</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Tunisia
+                                </td><td>10493620</td><td>11694351</td><td>15165396</td><td>19319957</td><td>14445136</td><td>16426570</td><td>17846965</td><td>17007446</td><td>17060465</td><td>16759748</td><td>14073488</td><td>13575131</td><td>14199816</td><td>15521229</td><td>14994819</td><td>13828833</td><td>16432745</td><td>18545385</td><td>20039656</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20339219</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Latvia
+                                </td><td>5302745</td><td>5891473</td><td>7878618</td><td>9268423</td><td>7148940</td><td>8850801</td><td>11988196</td><td>12685522</td><td>13324705</td><td>13782782</td><td>11649940</td><td>11607295</td><td>13189947</td><td>15065000</td><td>14447102</td><td>15196527</td><td>19458822</td><td>22494202</td><td>20594420</td><td>20220063</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Costa Rica
+                                </td><td>7150688</td><td>7254866</td><td>8927619</td><td>9744538</td><td>8836345</td><td>9044841</td><td>10222241</td><td>11250804</td><td>11472064</td><td>11251853</td><td>9587045</td><td>9914296</td><td>10607355</td><td>11255809</td><td>11452817</td><td>11625662</td><td>14345396</td><td>15319907</td><td>18106174</td><td>19882386</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Estonia
+                                </td><td>8245446</td><td>10040855</td><td>11738646</td><td>13698897</td><td>10446002</td><td>12811364</td><td>18139131</td><td>18161224</td><td>18284136</td><td>17465560</td><td>13907610</td><td>13967429</td><td>15387735</td><td>17851478</td><td>16807408</td><td>16901599</td><td>22303231</td><td>23600194</td><td>20108197</td><td>19773052</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Luxembourg
+                                </td><td>12714922</td><td>14183096</td><td>16197287</td><td>17380797</td><td>12542133</td><td>13911259</td><td>16307879</td><td>13726903</td><td>13826006</td><td>14790883</td><td>12625703</td><td>12838381</td><td>11532881</td><td>15148367</td><td>14667447</td><td>13824679</td><td>16816056</td><td>17395555</td><td>17197406</td><td>16215423</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Ghana
+                                </td><td>3059743</td><td>3613994</td><td>3533792</td><td>3809919</td><td>5070533</td><td>5233154</td><td>18146653</td><td>15761184</td><td>12643899</td><td>15504399</td><td>13755565</td><td>10655796</td><td>14358510</td><td>17099588</td><td>16768275</td><td></td><td>14823232</td><td>17378757</td><td>16874662</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15860376</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mongolia
+                                </td><td>1064385</td><td>1542321</td><td>1886553</td><td></td><td></td><td>2871174</td><td>4817496</td><td>4384669</td><td>4269056</td><td>5774331</td><td>4669280</td><td>4916326</td><td>6200593</td><td>7011758</td><td>7619754</td><td>7576311</td><td>9247110</td><td>12557709</td><td>15184463</td><td>15765101</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Myanmar
+                                </td><td></td><td></td><td></td><td></td><td></td><td>8873436</td><td>8127869</td><td>9053439</td><td>11436328</td><td>11451861</td><td>11431792</td><td>11672717</td><td>13877953</td><td>16702159</td><td>18117605</td><td>16949755</td><td>15153408</td><td>17084513</td><td>14752993</td><td>14923806</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Guatemala
+                                </td><td>5380816</td><td>3198084</td><td>6898540</td><td>7736697</td><td>7208586</td><td>8460153</td><td>10161041</td><td>10124387</td><td>10065329</td><td>10890691</td><td>10753226</td><td>10463396</td><td>11011392</td><td>10863493</td><td>11183088</td><td>11401650</td><td>13594246</td><td>15655882</td><td>14194336</td><td>14588300</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Papua New Guinea
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td>5499320</td><td>4517686</td><td></td><td></td><td></td><td></td><td></td><td></td><td>10195682</td><td>10398225</td><td>9657481</td><td>10928905</td><td>9933997</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13940759</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Turkmenistan
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4833039</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5444048</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6703192</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9577029</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2678579</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2674675</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7421683</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11250116</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12070901</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12517106</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10092586</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7963981</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8399163</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10130283</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3181251</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2514683</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3423084</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14433172</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15261471</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13708355</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Venezuela, Bolivarian Republic of
+                                </td><td>55412877</td><td>61385240</td><td>16189108</td><td>83477843</td><td>56583100</td><td>66962673</td><td>91094183</td><td>95034872</td><td>87961213</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">71477769</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38466110</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">31028115</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">33961461</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">37856529</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18862552</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5921390</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4838857</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4972327</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7625161</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13604535</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Panama
+                                </td><td>963216</td><td>8033926</td><td>8820595</td><td>9816620</td><td>10716687</td><td>12215863</td><td>15896225</td><td>16766628</td><td>15718136</td><td>13778161</td><td>12061293</td><td>11194931</td><td>10601014</td><td>11621377</td><td>11473935</td><td>9656808</td><td>13373218</td><td>15466804</td><td>16738253</td><td>13181447</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Armenia
+                                </td><td>936977</td><td>1003961</td><td>1121222</td><td>1055013</td><td>683989</td><td>1011425</td><td>1320411</td><td>1428121</td><td>1467800</td><td>1490190</td><td>1482667</td><td>1807790</td><td>2144963</td><td>2383414</td><td>2618637</td><td>2512497</td><td>2964798</td><td>5306984</td><td>8371155</td><td>13028124</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Dominican Republic
+                                </td><td>6287331</td><td>6793936</td><td>7247124</td><td>6859135</td><td>5529040</td><td>4766734</td><td>6112524</td><td>7168472</td><td>7960984</td><td>9927796</td><td>8384108</td><td>9785186</td><td>10224662</td><td>9395611</td><td>10078188</td><td>9848863</td><td>11831534</td><td>12390307</td><td>11931954</td><td>12923946</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bahrain
+                                </td><td>10238578</td><td>11661614</td><td>13664874</td><td>13082980</td><td>8384000</td><td>16059213</td><td>22561917</td><td>16621226</td><td>20036210</td><td>23745959</td><td>13819478</td><td>10550361</td><td>12485371</td><td>14347750</td><td>14167296</td><td>11559667</td><td>19331738</td><td>22252183</td><td>12406928</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12403360</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Iran, Islamic Republic of
+                                </td><td>60012000</td><td>63247000</td><td>83537407</td><td>107236085</td><td>77575221</td><td>108580979</td><td>137421481</td><td>132713014</td><td>92122800</td><td>90328135</td><td>60040642</td><td>78267311</td><td>91737444</td><td>96617521</td><td>50983095</td><td>33036571</td><td>69495784</td><td>93458233</td><td>104487285</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12301138</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sri Lanka
+                                </td><td>6159855</td><td>6760001</td><td>7661315</td><td>8176817</td><td>7121491</td><td>8304052</td><td>10011282</td><td>9369784</td><td>10004879</td><td>11295486</td><td>10439730</td><td>10545893</td><td>11741037</td><td></td><td>11974156</td><td>10706858</td><td>13331249</td><td>12770025</td><td>11617429</td><td>12023926</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Zambia
+                                </td><td>2206137</td><td>3805187</td><td>4719883</td><td>4769350</td><td>3809903</td><td>6524744</td><td>8812012</td><td>9358362</td><td>10596212</td><td>9682996</td><td>7343902</td><td>6437179</td><td>8156628</td><td>9111114</td><td>6962507</td><td>8060547</td><td>11217517</td><td>11689732</td><td>10535675</td><td>11275830</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Brunei Darussalam
+                                </td><td>6247896</td><td>7624295</td><td>7693279</td><td>10569069</td><td>7171066</td><td>8897560</td><td>12451283</td><td>13000828</td><td>11447187</td><td>10508833</td><td>6341863</td><td>4703523</td><td>5586316</td><td>6506565</td><td>7249807</td><td>6614320</td><td>10575072</td><td>14238438</td><td>11218109</td><td>11258495</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Lao People's Democratic Republic
+                                </td><td></td><td></td><td></td><td></td><td></td><td>1908745</td><td>1898022</td><td>1597135</td><td>2987772</td><td>2572201</td><td>2985095</td><td>3124169</td><td>4909734</td><td>5814806</td><td>5809350</td><td>6132785</td><td>7164608</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10222849</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10293431</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10940546</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Paraguay
+                                </td><td>3152568</td><td>3472354</td><td>4723553</td><td>6407112</td><td>5079610</td><td>6516535</td><td>7776442</td><td>7282792</td><td>9456253</td><td>9635735</td><td>8361163</td><td>8501196</td><td>8679987</td><td>9042469</td><td>7652036</td><td>8517932</td><td>10570970</td><td>9948328</td><td>11868906</td><td>10800832</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Uruguay
+                                </td><td>3421892</td><td>3989321</td><td>4517549</td><td>5941895</td><td>5404763</td><td>6724162</td><td>7911749</td><td>8709217</td><td>9065754</td><td>9165708</td><td>7984776</td><td>7010613</td><td>7946411</td><td>7641122</td><td>7816028</td><td>7010245</td><td>9541027</td><td>11190032</td><td>9189874</td><td>10248403</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Guinea
+                                </td><td>795732</td><td>770491</td><td>1058983</td><td>1430535</td><td>1300451</td><td>1896539</td><td>1732980</td><td>2176918</td><td>1780484</td><td>1946668</td><td>1511287</td><td>2410982</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6221987</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6250896</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6699977</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12137304</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10229924</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11429863</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18027777</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9609781</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Jordan
+                                </td><td>4284169</td><td>5166645</td><td>5700017</td><td>7781765</td><td>6365744</td><td>7023137</td><td>7963486</td><td>7877136</td><td>7919621</td><td>8385330</td><td>7832977</td><td>7509083</td><td>7469238</td><td>7750263</td><td>8312917</td><td>7943245</td><td>9356550</td><td>12779807</td><td>12589565</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9601965</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Ship stores and bunkers
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">70654</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21003</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14005</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">162181</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">169533</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">206196</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">189100</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29404</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">50484</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">256150</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">103557</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">119732</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">105009</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2956684</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7908959</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">224174</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">190798</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">731794</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">37688</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9361187</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bolivia, Plurinational State of
+                                </td><td>2945537</td><td>4229619</td><td>4886102</td><td>7053622</td><td>5483903</td><td>7051433</td><td>9213940</td><td>11990832</td><td>12371516</td><td>12899078</td><td>8737108</td><td>7126324</td><td>8194491</td><td>8964856</td><td>8924398</td><td>7015198</td><td>11030013</td><td>13652813</td><td>10910868</td><td>9059167</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bosnia and Herzegovina
+                                </td><td>2388483</td><td>3427782</td><td>4151965</td><td>5021083</td><td>3953920</td><td>4803107</td><td>5850079</td><td>5161809</td><td>5687463</td><td>5892102</td><td>5099186</td><td>5327588</td><td>6366918</td><td>7182146</td><td>6578244</td><td>6148985</td><td>8614111</td><td>9678153</td><td>9228186</td><td>8893857</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Macedonia, North
+                                </td><td>2042296</td><td>2415161</td><td>3398268</td><td>3990642</td><td>2708487</td><td>3351429</td><td>4478313</td><td>4015403</td><td>4298766</td><td>4964132</td><td>4530076</td><td>4784605</td><td>5682803</td><td>6906337</td><td>7195141</td><td>6633216</td><td>8186315</td><td>8729356</td><td>8994858</td><td>8423005</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Kenya
+                                </td><td>3419901</td><td>3501656</td><td>4080800</td><td>5000949</td><td>4463443</td><td>5169112</td><td>5782864</td><td>6134501</td><td>5831838</td><td>6108821</td><td>5932133</td><td>5697716</td><td>5746757</td><td>6049226</td><td>5836027</td><td>6025429</td><td>6742108</td><td>7390793</td><td>7216731</td><td>8255798</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mozambique
+                                </td><td>1745256</td><td>2381132</td><td>2412079</td><td>2653260</td><td>2147169</td><td>2243069</td><td>3604118</td><td>3469852</td><td>4023719</td><td>4725331</td><td>3232530</td><td>3354938</td><td>4687405</td><td>5160904</td><td>4722313</td><td>3460033</td><td>5111686</td><td>8199019</td><td>8276429</td><td>8211289</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Congo
+                                </td><td></td><td></td><td>6286798</td><td>9218826</td><td>8194624</td><td>6936652</td><td>15597395</td><td>7437933</td><td>10453102</td><td>8678580</td><td>8705531</td><td>7905441</td><td>8264703</td><td>11303439</td><td>5577729</td><td>4977501</td><td>2362230</td><td>8917437</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11923697</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7960614</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Trinidad and Tobago
+                                </td><td>10019965</td><td>14154011</td><td>13321789</td><td>18664478</td><td>9294016</td><td>11414402</td><td>15300191</td><td>13232766</td><td>19234746</td><td>14888117</td><td>10965881</td><td>8116234</td><td>9478164</td><td>10879713</td><td>7171253</td><td>5505147</td><td>8579957</td><td>13220758</td><td>7820638</td><td>7910706</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Gabon
+                                </td><td>5081880</td><td>6028724</td><td>6329609</td><td>9598419</td><td>5384945</td><td>8641754</td><td>5155507</td><td>12145697</td><td>13039994</td><td>13958997</td><td>10656271</td><td>9549341</td><td>5800588</td><td>8543152</td><td>7712434</td><td>7380926</td><td>8054148</td><td>10532700</td><td>12704277</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7869277</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Tanzania, United Republic of
+                                </td><td>1671778</td><td>1864681</td><td>2139347</td><td>3121079</td><td>2982405</td><td>4050546</td><td>4734960</td><td>5547229</td><td>4412549</td><td>5704654</td><td>5854231</td><td>4399810</td><td>4094291</td><td>3797407</td><td>4932713</td><td>5984824</td><td>6390863</td><td>6824846</td><td>7274329</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7789205</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Nicaragua
+                                </td><td>866023</td><td>758642</td><td>1194541</td><td>2537600</td><td>1393054</td><td>1847629</td><td>2280872</td><td>4550647</td><td>4594148</td><td>4973501</td><td>5050230</td><td>4591962</td><td>4925581</td><td>5013908</td><td>5272553</td><td>5087343</td><td>6495086</td><td>7359829</td><td>7378486</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7769133</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Kyrgyzstan
+                                </td><td>672014</td><td>794067</td><td>1134181</td><td>1617561</td><td>1178274</td><td>1488401</td><td>1978932</td><td>1683237</td><td>1773228</td><td>1883733</td><td>1646443</td><td>1543532</td><td>1790758</td><td>1764613</td><td>1965502</td><td>1964466</td><td>1658949</td><td>2254702</td><td>3308874</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7262395</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Honduras
+                                </td><td>1294425</td><td>1879661</td><td>2391439</td><td>3106368</td><td>2595325</td><td>3103683</td><td>3533561</td><td>4696174</td><td>3897174</td><td>4533348</td><td>4262027</td><td>4084642</td><td>5289789</td><td>4486630</td><td>3091163</td><td>4666296</td><td>4975949</td><td>6479173</td><td>7170971</td><td>6970520</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Iceland
+                                </td><td>3090526</td><td>3453146</td><td>4772043</td><td>5355430</td><td>4056962</td><td>4603089</td><td>5348791</td><td>5063442</td><td>4997710</td><td>5051300</td><td>4752417</td><td>4458954</td><td>4853473</td><td>5591188</td><td>5231459</td><td>4595669</td><td>5976689</td><td>7423913</td><td>6632834</td><td>6946842</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cameroon
+                                </td><td>2848655</td><td>3576420</td><td>4230115</td><td>2126728</td><td>1732408</td><td>3878433</td><td>2147386</td><td>4274981</td><td>4520922</td><td>5159520</td><td>4052643</td><td>2130450</td><td>3264185</td><td>3804848</td><td>4083807</td><td>3155095</td><td>4319099</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7840704</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7094193</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6703706</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Belarus
+                                </td><td>15977221</td><td>19738543</td><td>24275244</td><td>32570781</td><td>21304173</td><td>25283462</td><td>41418672</td><td>46059935</td><td>37203035</td><td>36080537</td><td>26660395</td><td>23537355</td><td>29239994</td><td>33726141</td><td>32955122</td><td>29179441</td><td>39889023</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11246065</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7876248</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6642494</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Namibia
+                                </td><td>2725999</td><td>3375927</td><td>4040274</td><td>4729337</td><td>5870620</td><td>5848292</td><td>5900941</td><td>5376995</td><td>6337216</td><td>5983840</td><td>4619179</td><td>4847421</td><td>5183908</td><td>7488296</td><td>6439325</td><td>5424088</td><td>4460521</td><td>6004803</td><td>5702643</td><td>6527693</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            El Salvador
+                                </td><td>3436476</td><td>3729993</td><td>4014539</td><td>4641070</td><td>3866080</td><td>4499243</td><td>5308179</td><td>5339088</td><td>5519300</td><td>5301546</td><td>4372604</td><td>4180333</td><td>4552996</td><td>4642690</td><td>4777618</td><td>4805450</td><td>6394889</td><td>7115105</td><td>6498114</td><td>6447499</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Burkina Faso
+                                </td><td>349269</td><td>507093</td><td>453374</td><td>473996</td><td>794020</td><td>1290523</td><td>2317830</td><td>2105683</td><td>2374447</td><td>2604182</td><td>2220535</td><td>2529151</td><td>2820721</td><td>3269734</td><td>3261124</td><td>4381069</td><td>5062869</td><td>4548742</td><td>4469324</td><td>5643566</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Senegal
+                                </td><td>1470807</td><td>1491566</td><td>1546256</td><td>2170481</td><td>2017386</td><td>2085662</td><td>2541705</td><td>2531665</td><td>2660989</td><td>2750172</td><td>2611672</td><td>2640277</td><td>3013160</td><td>3630401</td><td>4175809</td><td>3934554</td><td>4486066</td><td>5725131</td><td>5316530</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4715944</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Free Zones
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4106626</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4903086</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7559006</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3973695</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3632907</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6428593</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6474559</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9312093</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7001870</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6956549</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8390920</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8559085</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6344223</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6389380</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5720276</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3090593</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4050906</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5809851</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5094780</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4480113</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cyprus
+                                </td><td>1546373</td><td>1414866</td><td>1486412</td><td>1713315</td><td>1350949</td><td>1506458</td><td>1954770</td><td>1826017</td><td>2136944</td><td>3259080</td><td>3358860</td><td>3004339</td><td>3353324</td><td>5089774</td><td>3520899</td><td>3077931</td><td>3985818</td><td>4527820</td><td>5017795</td><td>4408806</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Equatorial Guinea
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6635020</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8445558</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9482957</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">16096443</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9366189</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9607731</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13319241</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15656300</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14676714</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13042331</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6832979</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4658489</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5341781</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6582631</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5186263</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3237944</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5217039</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10037890</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5165869</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4398949</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mauritania
+                                </td><td>556397</td><td></td><td>1353710</td><td>1627128</td><td>1164530</td><td>1818731</td><td>2457999</td><td>2623807</td><td>2462517</td><td>2139811</td><td>1831909</td><td>1731106</td><td>2057289</td><td>2184109</td><td>2890635</td><td>2946811</td><td>3266989</td><td>3778019</td><td>4071589</td><td>4149553</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Zimbabwe
+                                </td><td>1878365</td><td>5775967</td><td>2800978</td><td>1166272</td><td>1795154</td><td>2640578</td><td>3121209</td><td>4126269</td><td>4068060</td><td>3871574</td><td>2704096</td><td>3341151</td><td>3480382</td><td>4037945</td><td>4279384</td><td>4394831</td><td>6036173</td><td>6586208</td><td>7225586</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4051471</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Malta
+                                </td><td>2430592</td><td>2847260</td><td>3158339</td><td>3028516</td><td>2280269</td><td>3716754</td><td>5278694</td><td>5646270</td><td>5206239</td><td>4970788</td><td>3915448</td><td>4038643</td><td>4077732</td><td>3868514</td><td>4142922</td><td>2829642</td><td>3068873</td><td>3268742</td><td>3467883</td><td>3772880</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Albania
+                                </td><td>658233</td><td>792630</td><td>1070783</td><td>1354922</td><td>1087915</td><td>1549956</td><td>1948207</td><td>1967919</td><td>2331522</td><td>2430724</td><td>1929657</td><td>1962117</td><td>2301341</td><td>2875860</td><td>2719429</td><td>2415632</td><td>3562297</td><td>4306235</td><td>4374857</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3766568</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Botswana
+                                </td><td>4430628</td><td>4506182</td><td>5072523</td><td>4950877</td><td>3455712</td><td>4693238</td><td>5915297</td><td>6714347</td><td>7573299</td><td>8538069</td><td>6276860</td><td>7375731</td><td>5951364</td><td>6604211</td><td>5215426</td><td>4294764</td><td>7424962</td><td>8308478</td><td>5502717</td><td>3691979</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Moldova, Republic of
+                                </td><td>1091255</td><td>1051601</td><td>1341798</td><td>1591416</td><td>1282981</td><td>1541487</td><td>2216815</td><td>2161879</td><td>2428303</td><td>2339530</td><td>1966837</td><td>2044539</td><td>2425119</td><td>2706818</td><td>2779165</td><td>2467107</td><td>3144505</td><td>4332145</td><td>4048617</td><td>3555062</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Chad
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2174135</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2511858</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2514748</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3920143</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2299030</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3100789</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3860118</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3326418</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3211000</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3177773</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2397529</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1676059</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1340050</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1696503</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1338275</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1708940</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2991245</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4741921</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4436044</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3470799</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Ethiopia
+                                </td><td>1011230</td><td>948915</td><td>1183269</td><td>1542861</td><td>1493636</td><td>2147314</td><td>2542304</td><td>2741298</td><td>2591042</td><td>2977916</td><td>2697080</td><td>2615931</td><td>2862593</td><td>2671813</td><td>2678468</td><td>2526221</td><td>3057629</td><td>3083778</td><td>2857941</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3295705</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Uganda
+                                </td><td>812810</td><td>962193</td><td>1336668</td><td>1724295</td><td>1567614</td><td>1618603</td><td>2159077</td><td>2357493</td><td>2407736</td><td>2261964</td><td>2267009</td><td>2482313</td><td>2901296</td><td>3087274</td><td>3563785</td><td>4148958</td><td>3965317</td><td>3577444</td><td>6305023</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3278304</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Georgia
+                                </td><td>865454</td><td>935139</td><td>1232361</td><td>1497485</td><td>1133629</td><td>1677299</td><td>2186407</td><td>2376634</td><td>2910582</td><td>2861043</td><td>1792719</td><td>1818888</td><td>2344033</td><td>2538234</td><td>2699657</td><td>2554547</td><td>3291376</td><td>3887489</td><td>3043750</td><td>3194208</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sudan
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2449242</td><td>26037006</td><td>6204785</td><td>5587517</td><td>3993490</td><td>4240643</td><td>3619252</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4186338</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4164579</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5645453</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6063384</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5012014</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2751172</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Madagascar
+                                </td><td>852531</td><td>985929</td><td>1314187</td><td>1672354</td><td>1087844</td><td>1054611</td><td>1479709</td><td>1202143</td><td>1627764</td><td>2230941</td><td>1956428</td><td>2166904</td><td>2808106</td><td>3000696</td><td>2564400</td><td>1956910</td><td>2718729</td><td>3509026</td><td>3227416</td><td>2557063</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bahamas
+                                </td><td>270849</td><td>509420</td><td>669977</td><td>701529</td><td>584879</td><td>620143</td><td>726943</td><td>828692</td><td>811465</td><td>689194</td><td>442781</td><td>402715</td><td>473337</td><td>524222</td><td>537265</td><td>339360</td><td>543424</td><td>574311</td><td>700703</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2503753</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Liberia
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>194669</td><td>163437</td><td>271170</td><td>418057</td><td>171669</td><td>202889</td><td>153703</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2370813</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cayman Islands
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>22138</td><td>17082</td><td>37915</td><td>45326</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2236568</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Macao, China
+                                </td><td>2295983</td><td>2297736</td><td>2099721</td><td>1590879</td><td>718786</td><td>521167</td><td>563742</td><td>714328</td><td>831631</td><td>938149</td><td>1339013</td><td>1256603</td><td>996665</td><td>1156592</td><td>1023983</td><td>1024582</td><td>1392425</td><td>1366738</td><td>1221552</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2210701</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Eswatini
+                                </td><td>1277782</td><td>1462822</td><td>1113278</td><td>1129169</td><td>1287620</td><td>1532319</td><td>1607162</td><td>1705493</td><td>1861783</td><td>1883619</td><td>1736115</td><td>1571994</td><td>1801635</td><td>1851122</td><td>2001762</td><td>1752118</td><td>2068469</td><td>1990597</td><td>2095602</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1977829</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Marshall Islands
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">598352</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1170002</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">599462</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1697496</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">804308</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">730423</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">511488</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1044501</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">858123</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">854815</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">646789</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">636925</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">674283</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">781453</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1257464</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">791813</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1662471</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1577206</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1136966</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1803507</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Tajikistan
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>813493</td><td>897605</td><td>899320</td><td>983826</td><td>1073858</td><td>1115850</td><td>1311879</td><td>1786916</td><td>2330041</td><td>1293140</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1765803</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mauritius
+                                </td><td>2143866</td><td>2333369</td><td>2228669</td><td>2401466</td><td>1765792</td><td>1849522</td><td>2255421</td><td>2257737</td><td>2341299</td><td>2662999</td><td>2456696</td><td>2197276</td><td>2094865</td><td>1979069</td><td>1873604</td><td>1548472</td><td>1684826</td><td>1880859</td><td>1860980</td><td>1753473</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Afghanistan
+                                </td><td></td><td></td><td></td><td>540066</td><td>403441</td><td>388484</td><td>341149</td><td>401815</td><td>464008</td><td>570534</td><td>571405</td><td>596455</td><td>831927</td><td>875241</td><td>863833</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1822291</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1986135</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1666286</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1700344</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1595871</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Faroe Islands
+                                </td><td>601764</td><td>630967</td><td>746230</td><td>852091</td><td>761744</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">819523</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1079847</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1010439</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1330893</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1428484</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1300963</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1436920</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1533875</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1485332</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1583863</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1395052</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1667839</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1626366</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1754546</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1587493</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Greenland
+                                </td><td>402040</td><td>409834</td><td>431129</td><td>490156</td><td>373288</td><td>388640</td><td>493671</td><td>477771</td><td>541821</td><td>556510</td><td>406302</td><td>575333</td><td>595837</td><td>640897</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1294139</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1370072</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1439846</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1533226</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1669957</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1556576</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Lebanon
+                                </td><td>1879013</td><td>2282514</td><td>2816321</td><td>3478305</td><td>3484155</td><td>4254185</td><td>4266856</td><td>4746521</td><td>4179822</td><td>3752790</td><td>3459466</td><td>3509342</td><td>2843536</td><td>3829848</td><td>3731350</td><td>3807461</td><td>4229977</td><td>3491761</td><td>4560694</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1521500</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sierra Leone
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>279253</td><td>369867</td><td>630094</td><td>167880</td><td>204991</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">763542</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">605299</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1050031</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1375093</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1494051</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1508793</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Suriname
+                                </td><td>997421</td><td></td><td>1359057</td><td></td><td>1401839</td><td>2025567</td><td>2466872</td><td>2380469</td><td>2204441</td><td>1917671</td><td>1814317</td><td>1235283</td><td>2067394</td><td>1502817</td><td>1460966</td><td>1388641</td><td>2291326</td><td>2836282</td><td>2310900</td><td>1484158</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            New Caledonia
+                                </td><td>1113888</td><td>1135375</td><td>1647803</td><td>1632085</td><td>2082815</td><td>1267588</td><td>1657544</td><td>1292925</td><td>1237436</td><td>1618989</td><td>1261591</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1354226</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1655062</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2128213</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1859625</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1895763</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2055265</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3057459</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2422287</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1379628</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Togo
+                                </td><td>359904</td><td></td><td>280028</td><td>663561</td><td>737860</td><td>741369</td><td>990943</td><td>1113293</td><td>1290030</td><td>959896</td><td>793209</td><td>849540</td><td>870227</td><td>1024231</td><td>1025312</td><td>980130</td><td>1069303</td><td>1351193</td><td>1455976</td><td>1366135</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cuba
+                                </td><td>2318592</td><td>2980152</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2156107</td><td>2344188</td><td>2372779</td><td>2062469</td><td>1702812</td><td>1966040</td><td>2170009</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1642593</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1295994</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Niger
+                                </td><td>485723</td><td>469972</td><td>627075</td><td>1025554</td><td>628012</td><td>478625</td><td>1080650</td><td>1379850</td><td>1337151</td><td>1049677</td><td>794114</td><td>665422</td><td>871002</td><td>889679</td><td>854318</td><td>1247237</td><td>633014</td><td>446135</td><td>467409</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1274642</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Nepal
+                                </td><td></td><td></td><td></td><td></td><td>885999</td><td>874201</td><td>907634</td><td>870663</td><td>863258</td><td>900859</td><td>660182</td><td>728846</td><td>736979</td><td>781143</td><td>959629</td><td>855421</td><td>1665728</td><td>1299593</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1237904</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1264116</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Jamaica
+                                </td><td>1514467</td><td>1988808</td><td>2223961</td><td>2438810</td><td>1316037</td><td>1327602</td><td>1622860</td><td>1711790</td><td>1569117</td><td>1451889</td><td>1262585</td><td>1201787</td><td>1309718</td><td>1878239</td><td>1651161</td><td>1250599</td><td>1480710</td><td>1901416</td><td>1521868</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1155416</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Benin
+                                </td><td>288196</td><td>223415</td><td>274387</td><td>421064</td><td>425348</td><td>533902</td><td>388592</td><td>460338</td><td>602014</td><td>968326</td><td>625307</td><td>408689</td><td>741696</td><td>952105</td><td>850669</td><td>845407</td><td>1026204</td><td>899971</td><td>1054475</td><td>1112834</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Lesotho
+                                </td><td>403070</td><td>692911</td><td>119297</td><td>709879</td><td>602545</td><td>487296</td><td>752623</td><td>666184</td><td>352350</td><td>819274</td><td>609858</td><td>636795</td><td>673576</td><td>733148</td><td>645750</td><td>818488</td><td>977659</td><td>917187</td><td>831235</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">934653</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Malawi
+                                </td><td>507885</td><td>690601</td><td>877075</td><td>880308</td><td>1192453</td><td>1108529</td><td>1431901</td><td>1286728</td><td>1181511</td><td>1432127</td><td>1106631</td><td>1035099</td><td>889126</td><td>879825</td><td>912983</td><td>781981</td><td>1019154</td><td>944241</td><td>1032089</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">824060</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Syrian Arab Republic
+                                </td><td>6449882</td><td>10919371</td><td>11545710</td><td>14380038</td><td>9693797</td><td>11352924</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8201827</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2287692</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1531219</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1148747</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">856710</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">819943</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">798868</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">735871</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">748492</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">956674</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1110651</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1076509</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1245851</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">819570</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Haiti
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>218764</td><td>129504</td><td>216120</td><td>355315</td><td>173920</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1252368</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1342359</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1047836</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1387528</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1309157</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1055677</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">798494</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Fiji
+                                </td><td>701701</td><td>678908</td><td>745733</td><td>921911</td><td>628675</td><td>841361</td><td>1069471</td><td>1220602</td><td>1107990</td><td>1373264</td><td>897232</td><td>925193</td><td>998192</td><td>1017885</td><td>1028722</td><td>827647</td><td>815880</td><td>1070466</td><td>1078446</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">710553</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Solomon Islands
+                                </td><td>73225</td><td>116758</td><td>201793</td><td>229236</td><td>214591</td><td>226065</td><td>411540</td><td>466329</td><td>489145</td><td>458517</td><td>400401</td><td>437303</td><td>499715</td><td>569112</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">707567</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">553507</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">535720</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">572502</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">561307</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">669105</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Montenegro
+                                </td><td></td><td>556459</td><td>626289</td><td>616616</td><td>387540</td><td>436575</td><td>627532</td><td>468788</td><td>494376</td><td>440659</td><td>353080</td><td>355060</td><td>371463</td><td>400107</td><td>415484</td><td>365985</td><td>437051</td><td>736364</td><td>722520</td><td>660692</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mali
+                                </td><td>1075107</td><td>1526125</td><td>1440625</td><td>1918264</td><td></td><td>1996261</td><td>2374497</td><td>2610387</td><td></td><td></td><td></td><td>2847594</td><td>1902730</td><td>3624307</td><td>3642251</td><td>3989356</td><td>4173796</td><td>3904608</td><td>4006274</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">643663</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Seychelles
+                                </td><td>339724</td><td>379935</td><td></td><td>326646</td><td>331783</td><td>417798</td><td>968567</td><td>658822</td><td>574183</td><td>551250</td><td>475741</td><td>486910</td><td>594600</td><td>864798</td><td>844891</td><td>345439</td><td>407156</td><td>575471</td><td>547770</td><td>594542</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Rwanda
+                                </td><td>149908</td><td>143309</td><td>183513</td><td>398312</td><td>260660</td><td>240106</td><td>400076</td><td>387160</td><td>622449</td><td>615824</td><td>548835</td><td>555137</td><td>948319</td><td>1017862</td><td>1131956</td><td>1431176</td><td>1562504</td><td>1435898</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1393861</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">587484</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Eritrea
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27172</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">19177</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">74520</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29543</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29250</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15019</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">339210</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">592694</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">327809</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">585388</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">464302</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">377383</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">428659</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">514434</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">493975</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">647316</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">670367</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">837381</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">570481</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">565166</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Yemen
+                                </td><td>5607666</td><td>6654084</td><td>6298943</td><td>7583784</td><td>6258955</td><td>6437477</td><td>6947667</td><td>7062059</td><td>7129806</td><td>2416888</td><td>509858</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">943795</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2342932</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1670019</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1621891</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1636389</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2216075</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2141340</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1071443</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">560184</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bhutan
+                                </td><td>258368</td><td>413886</td><td>674524</td><td>521415</td><td>495846</td><td>413482</td><td>452963</td><td>531227</td><td></td><td></td><td></td><td>330843</td><td>389143</td><td>450939</td><td>444144</td><td>279938</td><td>454189</td><td>437882</td><td>435626</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">474092</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Barbados
+                                </td><td>361242</td><td>441214</td><td>314230</td><td>454195</td><td>322725</td><td>313684</td><td>508446</td><td>566439</td><td>467424</td><td>480753</td><td>482919</td><td>543203</td><td>485394</td><td>457730</td><td>444089</td><td>345206</td><td>350173</td><td>497642</td><td>461037</td><td>461264</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            South Sudan
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">646396</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2475813</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4414661</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2334858</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1475231</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1296238</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1665125</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1669064</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">856964</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">508817</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">511007</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">653024</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">459996</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Somalia
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">221697</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">158741</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">232625</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">189300</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">190709</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">293576</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">398870</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">505127</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">637486</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">714454</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">691971</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">632541</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">426277</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">488738</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">583223</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">475002</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">522006</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">751989</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1049476</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">448192</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Korea, Democratic People's Republic of
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1336158</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1827653</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2930217</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2237475</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1538344</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2145802</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3431982</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3171530</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3642085</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4046245</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3039357</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3536538</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2087860</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">367615</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">487718</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">188594</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">166622</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">370531</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">386888</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">387925</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Micronesia, Federated States of
+                                </td><td>12984</td><td>8922</td><td>16190</td><td>21194</td><td>18319</td><td>22739</td><td>36694</td><td>45090</td><td>27621</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">36175</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23996</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">61823</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">96360</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">130397</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">155272</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">132408</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">203664</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">203058</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">193288</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">332218</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Falkland Islands (Malvinas)
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">174262</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">162567</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">185530</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">206424</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">180372</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">187334</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">196845</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">219953</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">195112</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">208169</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">210695</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">260983</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">212768</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">310275</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">318029</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">419043</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">337434</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">405348</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">364776</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">326154</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Vanuatu
+                                </td><td></td><td>36698</td><td>29906</td><td></td><td>37746</td><td>46174</td><td>63532</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">456894</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">292312</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">655720</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">925433</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">653250</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">262989</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">187513</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">175292</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">211861</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">312871</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">224030</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">209615</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">316293</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Antigua and Barbuda
+                                </td><td>120636</td><td></td><td>98628</td><td></td><td>205702</td><td>34828</td><td>29028</td><td>29006</td><td>32923</td><td>23082</td><td>26261</td><td>61064</td><td>62391</td><td>25841</td><td>37400</td><td>21770</td><td>19147</td><td>21827</td><td>30497</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">279012</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Belize
+                                </td><td>207636</td><td>274429</td><td>266634</td><td>295058</td><td>261596</td><td>305093</td><td>379356</td><td>401140</td><td>413454</td><td>358429</td><td>328894</td><td>246262</td><td>293256</td><td>243304</td><td>244906</td><td>211873</td><td>257479</td><td>286430</td><td>253373</td><td>277036</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Maldives
+                                </td><td>154175</td><td>135603</td><td>108171</td><td>126363</td><td>76665</td><td>74203</td><td>121993</td><td>161607</td><td>166505</td><td>144840</td><td>144206</td><td>139571</td><td>199325</td><td>181663</td><td>158016</td><td>162558</td><td>151581</td><td>158393</td><td>162344</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">276239</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            British Virgin Islands
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1476426</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">385707</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">431853</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">555835</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">336058</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">526505</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">631831</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1259393</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1045896</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">479156</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">611186</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">704423</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">439330</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">352985</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">412379</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">561149</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">259340</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">374676</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">448144</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">249385</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bermuda
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>9624</td><td>21705</td><td>11969</td><td>8622</td><td>8317</td><td>11742</td><td>22912</td><td>26833</td><td>19104</td><td>28633</td><td>33527</td><td>22285</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">222803</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Curaçao
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>105014</td><td>115240</td><td>96336</td><td>82143</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">446198</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">383333</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">509177</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">211752</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Guinea-Bissau
+                                </td><td>23245</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>115476</td><td>112074</td><td>327224</td><td>176264</td><td>189269</td><td>244799</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">256594</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">181811</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">207766</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">225657</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">102816</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">211696</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Djibouti
+                                </td><td></td><td></td><td></td><td></td><td>363709</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>3829300</td><td>4608302</td><td>4784716</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">207563</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            French Polynesia
+                                </td><td>210287</td><td>186316</td><td>167047</td><td>195493</td><td>148271</td><td>153191</td><td>149818</td><td>139032</td><td>151488</td><td>170097</td><td>130194</td><td>199521</td><td>169175</td><td>155313</td><td>142134</td><td>80621</td><td>143139</td><td>146444</td><td>244186</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">200912</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Nauru
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4524</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9911</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">26571</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">135455</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23959</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">59312</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">76377</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">107655</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">68395</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">36529</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">33219</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22637</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27628</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21621</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34773</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">111409</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">209149</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">222598</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">223195</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">192396</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Burundi
+                                </td><td>113756</td><td>228522</td><td>156195</td><td>141786</td><td>112932</td><td>118156</td><td>197836</td><td>242700</td><td>206871</td><td>141501</td><td>236488</td><td>125971</td><td>149966</td><td>180347</td><td>180772</td><td>162313</td><td>113150</td><td>188869</td><td>217474</td><td>184439</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Gibraltar
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">228639</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">186916</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">268628</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">234971</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">279776</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">353981</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">327702</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">483190</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">548044</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1105933</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">409159</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">223043</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">375192</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">158479</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">149363</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">176264</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">107268</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">413498</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">197263</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">156927</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Aruba
+                                </td><td>106205</td><td>108965</td><td>97893</td><td>99874</td><td>135747</td><td>124523</td><td>151360</td><td>173061</td><td>167761</td><td>116214</td><td>80579</td><td>95397</td><td>89080</td><td>69766</td><td>83627</td><td>65944</td><td>88347</td><td>105514</td><td>111005</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">133363</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Kiribati
+                                </td><td>3573</td><td></td><td>10144</td><td>7518</td><td>6276</td><td>3894</td><td>8598</td><td>5816</td><td>6675</td><td>10159</td><td>10010</td><td>10506</td><td>15247</td><td>8186</td><td></td><td>9271</td><td>8876</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">126398</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">90947</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">108950</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Andorra
+                                </td><td></td><td>165380</td><td>150846</td><td>139100</td><td>100478</td><td>92319</td><td>114023</td><td>105978</td><td>98991</td><td>95158</td><td>89502</td><td>96367</td><td>117980</td><td>129335</td><td>125152</td><td>166781</td><td>163974</td><td>386143</td><td>252365</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">104618</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            United States Minor Outlying Islands
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">130268</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">241728</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">284346</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">346186</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">157849</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">205163</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">403338</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">393340</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">378473</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">224260</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">87907</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">126438</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">156522</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">201391</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">109182</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">126798</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">220078</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">172882</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1030401</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">94736</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Palestine, State of
+                                </td><td></td><td></td><td>512979</td><td>558446</td><td>518355</td><td>575513</td><td>745661</td><td>782369</td><td>900618</td><td>943717</td><td>957811</td><td>926499</td><td>1064884</td><td>1155634</td><td>1103808</td><td>1054621</td><td>1357640</td><td>1525160</td><td>1521388</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">93162</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Timor-Leste
+                                </td><td>43451</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>53136</td><td></td><td></td><td></td><td>24174</td><td>23092</td><td>141448</td><td>249889</td><td>458303</td><td>471774</td><td>163722</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">90019</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Montserrat
+                                </td><td>1442</td><td>1311</td><td>2701</td><td>4060</td><td>3148</td><td></td><td></td><td>1791</td><td>5962</td><td>3376</td><td>3336</td><td>4014</td><td>5985</td><td>5757</td><td>5588</td><td>5714</td><td>8433</td><td>6645</td><td>5766</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">86956</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Central African Republic
+                                </td><td></td><td>109837</td><td>131087</td><td>114201</td><td>80532</td><td>90559</td><td>103910</td><td>114212</td><td>48656</td><td>20767</td><td>96807</td><td>87967</td><td>199902</td><td>54932</td><td>125191</td><td>41044</td><td>58015</td><td>117824</td><td>113585</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">84954</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Saint Lucia
+                                </td><td>64220</td><td>93746</td><td>52455</td><td>164022</td><td></td><td></td><td></td><td>76289</td><td>158993</td><td>182587</td><td>171184</td><td>119206</td><td>141656</td><td>116814</td><td>97256</td><td>67437</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">68087</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">68381</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">82601</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">84895</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Tuvalu
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1151</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3928</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1414</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4148</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4584</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15396</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13265</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30998</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">25469</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13099</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38825</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">43757</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9442</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30892</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21024</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14932</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">133540</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">79627</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">53520</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">80674</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cabo Verde
+                                </td><td>89421</td><td>110286</td><td>114798</td><td>32018</td><td>171304</td><td>220180</td><td>305755</td><td>336084</td><td>69215</td><td>80409</td><td>66829</td><td>62705</td><td>49935</td><td>75271</td><td>61879</td><td>53118</td><td>45416</td><td>42340</td><td>43800</td><td>68245</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Saint Vincent and the Grenadines
+                                </td><td>39881</td><td>38107</td><td>47714</td><td>52206</td><td>49064</td><td>41516</td><td>38432</td><td>43042</td><td>48803</td><td>49307</td><td>47766</td><td>43899</td><td>42299</td><td>43666</td><td>40322</td><td>55215</td><td>34591</td><td>44931</td><td>40799</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">51621</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Gambia
+                                </td><td>4600</td><td>10227</td><td>12164</td><td>13670</td><td>66026</td><td>65111</td><td>95534</td><td>118765</td><td>106997</td><td>104567</td><td>93259</td><td>94473</td><td>22742</td><td>13068</td><td>31410</td><td>27900</td><td>26401</td><td>54185</td><td>83330</td><td>49642</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sao Tome and Principe
+                                </td><td>3416</td><td>3874</td><td>6729</td><td>10632</td><td>8117</td><td>6381</td><td>11042</td><td>6047</td><td>6938</td><td>10497</td><td>9223</td><td>10474</td><td>10823</td><td>12658</td><td>9860</td><td>12463</td><td>19175</td><td>22589</td><td>16555</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">48955</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Comoros
+                                </td><td>3741</td><td></td><td>8533</td><td>4290</td><td>12670</td><td>14442</td><td>26743</td><td>20611</td><td>16597</td><td>25677</td><td>15477</td><td>29842</td><td>38298</td><td>46375</td><td>49638</td><td>22993</td><td>35354</td><td>54638</td><td>28530</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">48400</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Saint Kitts and Nevis
+                                </td><td>34306</td><td>39706</td><td>34089</td><td>51168</td><td>37674</td><td>32013</td><td>44886</td><td>47651</td><td>40412</td><td>39159</td><td>31700</td><td>36865</td><td>33246</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">96218</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">81152</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">71134</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">73059</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">54237</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">88849</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">48019</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bonaire, Sint Eustatius and Saba
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3233</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">155434</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3571</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13108</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">65908</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">191859</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">125113</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">32373</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18909</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6043</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">189622</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">45503</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Samoa
+                                </td><td>87170</td><td>65147</td><td>97467</td><td>71991</td><td>45976</td><td>70250</td><td>66264</td><td>76102</td><td>62109</td><td>50922</td><td>54308</td><td>55946</td><td>44316</td><td>46407</td><td>49335</td><td>37390</td><td>28992</td><td>43481</td><td>42948</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">35614</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cook Islands
+                                </td><td>5239</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17706</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">16033</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30692</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20695</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24345</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34863</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">51450</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">26651</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34142</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">25677</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">36902</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">47763</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">44281</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">32718</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28776</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">31866</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27971</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30742</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">35130</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Tokelau
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30570</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20799</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27326</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27785</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38861</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">31726</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">44289</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">43958</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">40264</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21980</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">26211</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18747</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">73365</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">54598</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22264</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">45091</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29409</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">330049</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">166361</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">33010</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Saint Helena
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14742</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14582</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17699</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">44127</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23285</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21163</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24594</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">19471</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22021</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24641</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">37892</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27172</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28532</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">33829</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24086</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13628</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">40558</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">41821</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">39818</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">31443</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Dominica
+                                </td><td>41783</td><td>41473</td><td>36833</td><td>39994</td><td>33486</td><td>34116</td><td>31270</td><td>37013</td><td>48013</td><td></td><td></td><td>17730</td><td>11731</td><td>10315</td><td>13213</td><td>13145</td><td>14145</td><td>7866</td><td>22042</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28683</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Grenada
+                                </td><td>27645</td><td>25371</td><td>33411</td><td>30538</td><td></td><td>24915</td><td>31326</td><td>38048</td><td>41234</td><td>36480</td><td>33319</td><td>35105</td><td>30518</td><td>37746</td><td>34481</td><td>24620</td><td>35163</td><td>37472</td><td>46055</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28116</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Turks and Caicos Islands
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td>8533</td><td>11830</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">58698</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34752</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">55841</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">54053</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34005</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">50825</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">189396</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">110533</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">51354</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">59562</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">31040</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">25583</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Tonga
+                                </td><td></td><td></td><td></td><td>9292</td><td>7798</td><td>8257</td><td>14392</td><td>15583</td><td>17084</td><td>18879</td><td></td><td></td><td>33294</td><td>24631</td><td>42476</td><td>16963</td><td>12793</td><td>61864</td><td>11934</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22697</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Palau
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>8999</td><td></td><td>11400</td><td>6385</td><td>6540</td><td>6420</td><td>8621</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23027</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15493</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5784</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8245</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6024</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20937</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            French Southern and Antarctic Territories
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28494</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7479</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6497</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11440</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8352</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">69141</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17563</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17943</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">37211</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">26289</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20279</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20854</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15527</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29065</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">19981</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34954</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18699</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24043</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23786</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15831</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            British Indian Ocean Territory
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4006</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4276</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4391</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8359</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6118</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4502</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14669</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">32052</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">34050</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">33827</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">32568</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20224</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17843</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9617</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">83209</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13529</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4025</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6060</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">35619</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15611</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Christmas Island
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18012</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20209</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28975</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">55290</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12395</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17027</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23018</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38720</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30034</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">36359</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">36180</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24317</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21249</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">21976</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17831</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15310</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14854</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">16570</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11746</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11621</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Saint Pierre and Miquelon
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12165</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30554</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18666</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15216</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9908</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6943</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14569</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7128</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6339</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3695</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3467</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5134</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5487</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6721</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8057</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7892</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9919</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8828</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4373</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8357</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            American Samoa
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">413</td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">402</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">980</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1157</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">49108</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9843</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13170</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13323</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11912</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">24329</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">17711</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18145</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11428</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9004</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9110</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8476</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7757</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Niue
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1720</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2442</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2963</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9381</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">76125</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">300426</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4129</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3605</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1675</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3979</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2507</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2894</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">54868</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">132575</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">64149</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">80159</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7905</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7453</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9365</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7169</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sint Maarten (Dutch part)
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27099</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">55486</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">71358</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">78581</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">30326</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">37462</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">74274</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11897</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">19179</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8150</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22541</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11357</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11977</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4932</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Anguilla
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9286</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10880</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14645</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13390</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15429</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8904</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15193</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10969</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12640</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22210</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12480</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14848</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14192</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13560</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">22884</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8974</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7709</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13463</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13262</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4172</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Western Sahara
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1976</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4712</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5428</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">11377</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13697</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1091</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4274</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1180</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1860</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4750</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1346</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8896</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">900</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1269</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3213</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7517</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6645</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">508</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6956</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4130</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Cocos (Keeling) Islands
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2534</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6373</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5787</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29916</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5479</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9669</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">54683</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7067</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6956</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8848</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">10518</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4585</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4099</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5289</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4665</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4969</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9159</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3746</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6567</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4049</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Guam
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">213</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">684</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">211</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1115</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">226</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">162</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">136</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">205</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">118</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">129</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">603</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">495</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2093</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">896</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1072</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1546</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3312</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3808</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2059</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3439</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Norfolk Island
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1342</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1455</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3271</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4133</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4582</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2144</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4637</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3836</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6002</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4376</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5094</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1434</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2214</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2964</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2865</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2530</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2262</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1986</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2167</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3365</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Northern Mariana Islands
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13238</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14448</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">13893</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">14375</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5421</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4217</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2902</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4203</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4685</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2777</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3060</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4145</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4158</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3660</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4891</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8054</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3443</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2977</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2643</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2676</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Pitcairn
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4445</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">28576</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6693</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9842</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3918</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2078</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4449</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6715</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1714</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1341</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1633</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2856</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1744</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2245</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2295</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3434</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6676</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">462357</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1636</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">898</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Wallis and Futuna Islands
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1145</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1369</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1145</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">18815</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">878</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2247</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">429</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1350</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">872</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2199</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1736</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">890</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1072</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">601</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2090</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1691</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">701</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">614</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2110</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">328</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Neutral Zone
+                                </td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">134</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2523</td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">25</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">16</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1</td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">50</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">144</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">78</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">42</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">45</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">485</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">416</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">304</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Bouvet Island
+                                </td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">8</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">12</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">26</td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">19</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">38</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">66</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">555</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">45</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">80</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">350</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">42</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">142</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            West Asia not elsewhere specified
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">23</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">15</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">29</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">20</td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            British Antarctic Territory
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1</td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">6</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">5</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">146</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">7</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">68</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3</td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Mayotte
+                                </td><td>6430</td><td>7402</td><td>7813</td><td>7742</td><td>6780</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">9856</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">16515</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">39982</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">27677</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Caribbean Nes
+                                </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">2</td><td></td><td></td><td></td><td></td><td></td><td></td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Netherlands Antilles
+                                </td><td>90937</td><td>129272</td><td>116110</td><td>146230</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">3565700</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1912690</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+		</tr><tr align="right" style="background-color:White;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Serbia and Montenegro
+                                </td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">4528218</td><td title="Mirror data" style="color:Goldenrod;border-color:#002B54;">1605365</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+		</tr><tr align="right" style="background-color:#F7F6F3;font-size:80%;">
+			<td align="left" style="width:30%;">
+                            Sudan (before 2012)
+                                </td><td>4502541</td><td>5252573</td><td>8942633</td><td>11809417</td><td>7505949</td><td>11529255</td><td>8981723</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+		</tr>
+	</table>
+</div></body></html>
