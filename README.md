@@ -85,3 +85,8 @@ The hold-out file compares BNN, BNN with Kalman flags, and the naive baseline on
 ## License and use
 
 Course and research portfolio use. If you publish a derivative, retain attribution to data providers (ITC Trade Map) and document your ADVI step count and software versions.
+## Note
+
+This repository is an adapted public version of a course project. It preserves the main idea and learning purpose of the original work, but some details, datasets, methods, and presentation elements have been modified for sharing and educational use.
+
+This work is provided in good faith as a reference only and should not be copied or submitted as academic work by others. Thank you! 
